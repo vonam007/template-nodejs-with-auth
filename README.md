@@ -1,6 +1,6 @@
-# UCPC Backend (template-nodejs-with-auth)
+# template-nodejs-with-auth
 
-A small Express + Sequelize backend template for handling user registration, team management, and admin operations. It provides JWT-based authentication, user/team/process models, CSV export utilities, and admin APIs.
+A small Express + Sequelize backend template for handling user registration and admin operations. It provides JWT-based authentication, user and admin APIs.
 
 ## Quick overview
 
@@ -92,7 +92,7 @@ Auth endpoints (in `authRoutes`):
 - `POST /logout` — revoke a refresh token
 
 Other API endpoints (examples, implemented in `apiController`):
-- User and team management (get users, get user by id, update user info)
+- User management (get users, get user by id, update user info)
 - Admin actions (confirm payment, reset user password, delete user)
 
 Refer to controllers and routes for full endpoint list and request/response shapes.
